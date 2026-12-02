@@ -1,0 +1,6 @@
+aiogram>=3,<4
+openai>=1
+python-dotenv>=1
+chromadb>=0.5,<2
+pypdf>=4
+python-docx>=1
